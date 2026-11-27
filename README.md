@@ -13,7 +13,7 @@ Setiap pilihan memiliki konsekuensi yang akan memengaruhi jumlah koin dan hasil 
 - Sistem inventory untuk memilih dan mengelola barang.
 - Sistem koin berdasarkan ketepatan pelayanan.
 - Masa percobaan selama tiga hari.
-- Dua kemungkinan akhir permainan, yaitu Good Ending dan Bad Ending.
+- Dua ending permainan, yaitu Good Ending dan Bad Ending.
 
 ## 🕹️ Kontrol Permainan
 
