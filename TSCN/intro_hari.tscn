@@ -1,0 +1,99 @@
+[gd_scene format=3 uid="uid://beqdy85284xlu"]
+
+[ext_resource type="Script" uid="uid://cakxuyjkykxxw" path="res://intro_hari.gd" id="1_a5pxy"]
+[ext_resource type="FontFile" uid="uid://lwg1llwshtl" path="res://PressStart2P-Regular.ttf" id="2_4a218"]
+[ext_resource type="PackedScene" uid="uid://bf4oejqndvbom" path="res://node_2d.tscn" id="2_fi8nk"]
+[ext_resource type="AudioStream" uid="uid://c08v67fryvqcy" path="res://sound/mixkit-keyboard-typing-1386.wav" id="4_fi8nk"]
+
+[node name="IntroHari" type="Control" unique_id=301729996]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_a5pxy")
+gameplay_scene = ExtResource("2_fi8nk")
+
+[node name="Latar" type="ColorRect" parent="." unique_id=427060648]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="JudulHari" type="Label" parent="." unique_id=1099305252]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -216.0
+offset_top = 214.0
+offset_right = 216.0
+offset_bottom = 250.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_4a218")
+theme_override_font_sizes/font_size = 36
+text = "HARI PERTAMA"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Narasi" type="Label" parent="." unique_id=1043798382]
+custom_minimum_size = Vector2(850, 200)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_4a218")
+theme_override_font_sizes/font_size = 19
+text = "Hari ini adalah hari pertamamu menjadi karyawan
+ magang di sebuah supermarket.
+Kamu harus membuktikan 
+kemampuanmu dalam melayani pelanggan."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Target" type="Label" parent="." unique_id=720085450]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -358.0
+offset_top = -329.0
+offset_right = 346.0
+offset_bottom = -306.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.65882355, 0.8627451, 0.84313726, 1)
+theme_override_fonts/font = ExtResource("2_4a218")
+theme_override_font_sizes/font_size = 15
+text = "TARGET HARI PERTAMA: 3 PELANGGAN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TombolLanjut" type="Button" parent="." unique_id=98225695]
+custom_minimum_size = Vector2(250, 60)
+layout_mode = 0
+offset_left = 441.0
+offset_top = 374.0
+offset_right = 691.0
+offset_bottom = 434.0
+theme_override_fonts/font = ExtResource("2_4a218")
+text = "MULAI BERMAIN"
+
+[node name="SFXKetikan" type="AudioStreamPlayer2D" parent="." unique_id=1083433796]
+stream = ExtResource("4_fi8nk")
+volume_db = 20.0
+bus = &"SFX"

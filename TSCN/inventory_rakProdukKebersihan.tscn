@@ -1,0 +1,252 @@
+[gd_scene format=3 uid="uid://ccga6pvk35x55"]
+
+[ext_resource type="Script" uid="uid://ddldufrqeol8" path="res://inventory_rak_produk_kebersihan.gd" id="1_8m84y"]
+[ext_resource type="Texture2D" uid="uid://dvjaq054xaid7" path="res://Sample-InventorySlotsSet.png" id="2_alhgo"]
+[ext_resource type="Texture2D" uid="uid://btrflneuw4wci" path="res://Asset/produk_kebersihan/produk_kebersihan_01.png" id="3_byiyf"]
+[ext_resource type="FontFile" uid="uid://lwg1llwshtl" path="res://PressStart2P-Regular.ttf" id="4_byiyf"]
+[ext_resource type="Texture2D" uid="uid://dmbomod0wrhq6" path="res://Asset/produk_kebersihan/produk_kebersihan_02.png" id="4_hccbd"]
+[ext_resource type="Texture2D" uid="uid://cq5dwn77gel0l" path="res://Asset/produk_kebersihan/produk_kebersihan_03.png" id="5_22ogp"]
+[ext_resource type="Texture2D" uid="uid://crlssu5yktg2j" path="res://Asset/produk_kebersihan/produk_kebersihan_04.png" id="6_k0dya"]
+[ext_resource type="Texture2D" uid="uid://c2wbtwv4j051t" path="res://Asset/produk_kebersihan/produk_kebersihan_05.png" id="7_ncdsb"]
+[ext_resource type="Texture2D" uid="uid://mjnssueppcx6" path="res://Asset/sapu.png" id="8_uwo07"]
+[ext_resource type="Texture2D" uid="uid://cvqhhbg1xwdll" path="res://Asset/pel.png" id="9_soi8s"]
+[ext_resource type="Texture2D" uid="uid://ci21c13e6x06l" path="res://Asset/kemoceng.png" id="10_mtofh"]
+[ext_resource type="AudioStream" uid="uid://bi1lyq0lnh0ln" path="res://sound/button-click-01.wav" id="12_hccbd"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rehd0"]
+atlas = ExtResource("2_alhgo")
+region = Rect2(140, 0, 75, 75)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1diyn"]
+bg_color = Color(0.37657496, 0.4674021, 0.52944994, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xov0e"]
+bg_color = Color(0.5533921, 0.631774, 0.6318321, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dulum"]
+bg_color = Color(0.26541033, 0.31784287, 0.39222664, 1)
+
+[node name="InventoryRak" type="Control" unique_id=183840752]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_8m84y")
+
+[node name="PanelInventory" type="TextureRect" parent="." unique_id=1659153703]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -195.5
+offset_top = -195.5
+offset_right = 195.5
+offset_bottom = 195.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("AtlasTexture_rehd0")
+expand_mode = 1
+
+[node name="AreaBarang" type="MarginContainer" parent="PanelInventory" unique_id=1344091370]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -0.5
+offset_top = -1.5
+offset_right = 7.5
+offset_bottom = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 25
+theme_override_constants/margin_top = 25
+theme_override_constants/margin_right = 25
+theme_override_constants/margin_bottom = 25
+
+[node name="GridBarang" type="GridContainer" parent="PanelInventory/AreaBarang" unique_id=2023809530]
+layout_mode = 2
+columns = 4
+
+[node name="KartuBarangCincang" type="VBoxContainer" parent="PanelInventory/AreaBarang/GridBarang" unique_id=216913855]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+
+[node name="GambarBarang" type="TextureRect" parent="PanelInventory/AreaBarang/GridBarang/KartuBarangCincang" unique_id=723880629]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+texture = ExtResource("3_byiyf")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NamaBarang" type="Label" parent="PanelInventory/AreaBarang/GridBarang/KartuBarangCincang" unique_id=1514248892]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_byiyf")
+theme_override_font_sizes/font_size = 5
+text = "Hand Sanitizer"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="KartuBarangPotong" type="VBoxContainer" parent="PanelInventory/AreaBarang/GridBarang" unique_id=306996631]
+custom_minimum_size = Vector2(85, 75)
+layout_mode = 2
+
+[node name="GambarBarang" type="TextureRect" parent="PanelInventory/AreaBarang/GridBarang/KartuBarangPotong" unique_id=272065253]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+texture = ExtResource("4_hccbd")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NamaBarang" type="Label" parent="PanelInventory/AreaBarang/GridBarang/KartuBarangPotong" unique_id=368606972]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_byiyf")
+theme_override_font_sizes/font_size = 4
+text = "Pembersih
+Toilet"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="KartuBarangUtuh" type="VBoxContainer" parent="PanelInventory/AreaBarang/GridBarang" unique_id=682338785]
+custom_minimum_size = Vector2(85, 75)
+layout_mode = 2
+
+[node name="GambarBarang" type="TextureRect" parent="PanelInventory/AreaBarang/GridBarang/KartuBarangUtuh" unique_id=593287258]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+texture = ExtResource("5_22ogp")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NamaBarang" type="Label" parent="PanelInventory/AreaBarang/GridBarang/KartuBarangUtuh" unique_id=1092349498]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_byiyf")
+theme_override_font_sizes/font_size = 5
+text = "Pembersih Kaca"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="KartuBarangSlice" type="VBoxContainer" parent="PanelInventory/AreaBarang/GridBarang" unique_id=1580385229]
+custom_minimum_size = Vector2(85, 75)
+layout_mode = 2
+
+[node name="GambarBarang" type="TextureRect" parent="PanelInventory/AreaBarang/GridBarang/KartuBarangSlice" unique_id=1033046970]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+texture = ExtResource("6_k0dya")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NamaBarang" type="Label" parent="PanelInventory/AreaBarang/GridBarang/KartuBarangSlice" unique_id=65225421]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_byiyf")
+theme_override_font_sizes/font_size = 6
+text = "Spons"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="KartuBarangKotak" type="VBoxContainer" parent="PanelInventory/AreaBarang/GridBarang" unique_id=849623769]
+custom_minimum_size = Vector2(85, 80)
+layout_mode = 2
+alignment = 1
+
+[node name="GambarBarang" type="TextureRect" parent="PanelInventory/AreaBarang/GridBarang/KartuBarangKotak" unique_id=1906992388]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+texture = ExtResource("7_ncdsb")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NamaBarang" type="Label" parent="PanelInventory/AreaBarang/GridBarang/KartuBarangKotak" unique_id=1010503919]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_byiyf")
+theme_override_font_sizes/font_size = 6
+text = "Tissue"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="KartuBarangKotak2" type="VBoxContainer" parent="PanelInventory/AreaBarang/GridBarang" unique_id=1848892556]
+custom_minimum_size = Vector2(85, 80)
+layout_mode = 2
+alignment = 1
+
+[node name="GambarBarang" type="TextureRect" parent="PanelInventory/AreaBarang/GridBarang/KartuBarangKotak2" unique_id=1836358688]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+texture = ExtResource("8_uwo07")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NamaBarang" type="Label" parent="PanelInventory/AreaBarang/GridBarang/KartuBarangKotak2" unique_id=1257768152]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_byiyf")
+theme_override_font_sizes/font_size = 6
+text = "Sapu"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="KartuBarangKotak3" type="VBoxContainer" parent="PanelInventory/AreaBarang/GridBarang" unique_id=1413170315]
+custom_minimum_size = Vector2(85, 80)
+layout_mode = 2
+alignment = 1
+
+[node name="GambarBarang" type="TextureRect" parent="PanelInventory/AreaBarang/GridBarang/KartuBarangKotak3" unique_id=1377421831]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+texture = ExtResource("9_soi8s")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NamaBarang" type="Label" parent="PanelInventory/AreaBarang/GridBarang/KartuBarangKotak3" unique_id=76558220]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_byiyf")
+theme_override_font_sizes/font_size = 6
+text = "Pel"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="KartuBarangKotak4" type="VBoxContainer" parent="PanelInventory/AreaBarang/GridBarang" unique_id=1786712492]
+custom_minimum_size = Vector2(85, 80)
+layout_mode = 2
+alignment = 1
+
+[node name="GambarBarang" type="TextureRect" parent="PanelInventory/AreaBarang/GridBarang/KartuBarangKotak4" unique_id=1120185843]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+texture = ExtResource("10_mtofh")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NamaBarang" type="Label" parent="PanelInventory/AreaBarang/GridBarang/KartuBarangKotak4" unique_id=1790203883]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_byiyf")
+theme_override_font_sizes/font_size = 6
+text = "Kemoceng"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TombolClose" type="Button" parent="PanelInventory" unique_id=1256372576]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -40.0
+offset_bottom = 40.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_1diyn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_xov0e")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_dulum")
+text = "X"
+
+[node name="SFXTutup" type="AudioStreamPlayer2D" parent="." unique_id=1230469235]
+stream = ExtResource("12_hccbd")
+volume_db = 5.0
+bus = &"SFX"
+
+[connection signal="pressed" from="PanelInventory/TombolClose" to="." method="_on_tombol_close_pressed"]

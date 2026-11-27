@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://cjkcdgaej4tn1"]
+
+[ext_resource type="FontFile" uid="uid://lwg1llwshtl" path="res://PressStart2P-Regular.ttf" id="1_ln0ki"]
+[ext_resource type="Script" uid="uid://c3tatqotxgnq6" path="res://intro_hari_kedua.gd" id="1_n3js2"]
+[ext_resource type="AudioStream" uid="uid://c08v67fryvqcy" path="res://sound/mixkit-keyboard-typing-1386.wav" id="3_g37o3"]
+
+[node name="IntroHariKedua" type="Control" unique_id=1127040406]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_n3js2")
+
+[node name="Latar" type="ColorRect" parent="." unique_id=1590180097]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="JudulHari" type="Label" parent="." unique_id=142297300]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -175.0
+offset_top = 214.0
+offset_right = 175.0
+offset_bottom = 249.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("1_ln0ki")
+theme_override_font_sizes/font_size = 35
+text = "HARI KEDUA"
+
+[node name="Narasi" type="Label" parent="." unique_id=392954448]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.44700003
+anchor_right = 0.5
+anchor_bottom = 0.44700003
+offset_left = -20.0
+offset_top = -5.656006
+offset_right = 20.0
+offset_bottom = 54.843994
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_ln0ki")
+theme_override_font_sizes/font_size = 19
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Target" type="Label" parent="." unique_id=1646621153]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -257.0
+offset_top = -329.0
+offset_right = 253.0
+offset_bottom = -305.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.65882355, 0.8627451, 0.84313726, 1)
+theme_override_fonts/font = ExtResource("1_ln0ki")
+theme_override_font_sizes/font_size = 17
+text = "TARGET HARI KEDUA: 5 PELANGGAN"
+
+[node name="TombolLanjut" type="Button" parent="." unique_id=1345850233]
+custom_minimum_size = Vector2(250, 60)
+layout_mode = 0
+offset_left = 441.0
+offset_top = 374.0
+offset_right = 691.0
+offset_bottom = 434.0
+theme_override_fonts/font = ExtResource("1_ln0ki")
+text = "MULAI BERMAIN"
+
+[node name="SFXKetikan" type="AudioStreamPlayer2D" parent="." unique_id=1525757779]
+stream = ExtResource("3_g37o3")
+volume_db = 20.0
+bus = &"SFX"

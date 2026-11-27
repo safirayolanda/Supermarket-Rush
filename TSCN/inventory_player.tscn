@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://brsdym25s1n5k"]
+
+[ext_resource type="Script" uid="uid://bp0maahqk877h" path="res://inventory_player.gd" id="1_1ab2u"]
+[ext_resource type="Texture2D" uid="uid://dvjaq054xaid7" path="res://Sample-InventorySlotsSet.png" id="1_l16ns"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rehd0"]
+atlas = ExtResource("1_l16ns")
+region = Rect2(112, 79, 24, 24)
+
+[node name="InventoryPlayer" type="Control" unique_id=1027969955]
+layout_mode = 3
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -110.0
+offset_bottom = -15.0
+grow_horizontal = 2
+grow_vertical = 0
+script = ExtResource("1_1ab2u")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1024277585]
+custom_minimum_size = Vector2(55, 55)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 8
+
+[node name="BackgroundPlayer" type="TextureRect" parent="HBoxContainer" unique_id=1625875435]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+texture = SubResource("AtlasTexture_rehd0")
+expand_mode = 2
+stretch_mode = 5
+
+[node name="Icon Barang" type="TextureRect" parent="HBoxContainer/BackgroundPlayer" unique_id=609792188]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BackgroundPlayer2" type="TextureRect" parent="HBoxContainer" unique_id=1892800846]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+texture = SubResource("AtlasTexture_rehd0")
+expand_mode = 2
+stretch_mode = 5
+
+[node name="Icon Barang" type="TextureRect" parent="HBoxContainer/BackgroundPlayer2" unique_id=1461812606]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BackgroundPlayer3" type="TextureRect" parent="HBoxContainer" unique_id=775721568]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+texture = SubResource("AtlasTexture_rehd0")
+expand_mode = 2
+stretch_mode = 5
+
+[node name="Icon Barang" type="TextureRect" parent="HBoxContainer/BackgroundPlayer3" unique_id=334682326]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2

@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://dgcvml2buh1ke"]
+
+[ext_resource type="Texture2D" uid="uid://bij860mfhhki3" path="res://Pixel-Art Supermarket Storefront.png" id="1_06t4h"]
+[ext_resource type="Script" uid="uid://d2jb4ghimomuy" path="res://main_menu.gd" id="1_glbon"]
+[ext_resource type="Texture2D" uid="uid://dfo2tafp1i645" path="res://1791534309735.png" id="2_7vrkn"]
+[ext_resource type="AudioStream" uid="uid://bty5njqbi2da6" path="res://sound/spring-morning.ogg" id="5_glbon"]
+[ext_resource type="AudioStream" uid="uid://bi1lyq0lnh0ln" path="res://sound/button-click-01.wav" id="6_qe12f"]
+[ext_resource type="PackedScene" uid="uid://dudbvi8o08jrl" path="res://panel_settings.tscn" id="7_qe12f"]
+[ext_resource type="Texture2D" uid="uid://cltsljaqjnyad" path="res://play.png" id="8_dy7ct"]
+[ext_resource type="Texture2D" uid="uid://db1sj7yd1pm66" path="res://setting.png" id="9_0o4t1"]
+
+[node name="MainMenu" type="Control" unique_id=1315163709]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_glbon")
+
+[node name="Background" type="TextureRect" parent="." unique_id=286637709]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_06t4h")
+expand_mode = 1
+
+[node name="Title" type="TextureRect" parent="." unique_id=935304666]
+layout_mode = 0
+offset_left = 283.0
+offset_top = 2.0
+offset_right = 865.0
+offset_bottom = 304.0
+texture = ExtResource("2_7vrkn")
+expand_mode = 1
+
+[node name="MusikMenu" type="AudioStreamPlayer2D" parent="." unique_id=1639354404]
+stream = ExtResource("5_glbon")
+volume_db = -5.0
+autoplay = true
+bus = &"BGM"
+
+[node name="SFXButton" type="AudioStreamPlayer2D" parent="." unique_id=196442748]
+stream = ExtResource("6_qe12f")
+volume_db = 5.0
+bus = &"SFX"
+
+[node name="PanelSettings" parent="." unique_id=1806214249 instance=ExtResource("7_qe12f")]
+visible = false
+layout_mode = 1
+
+[node name="TombolPlay" type="TextureButton" parent="." unique_id=529879734]
+layout_mode = 0
+offset_left = 493.0
+offset_top = 289.0
+offset_right = 659.316
+offset_bottom = 455.31598
+texture_normal = ExtResource("8_dy7ct")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="TombolSettings" type="TextureButton" parent="." unique_id=425763064]
+layout_mode = 0
+offset_left = 486.0
+offset_top = 400.0
+offset_right = 671.0
+offset_bottom = 585.0
+texture_normal = ExtResource("9_0o4t1")
+ignore_texture_size = true
+stretch_mode = 5
+
+[connection signal="pressed" from="TombolPlay" to="." method="_on_tombol_play_pressed"]

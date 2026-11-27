@@ -1,0 +1,171 @@
+[gd_scene format=3 uid="uid://df8aq34mhm8jl"]
+
+[ext_resource type="Script" path="res://good_ending.gd" id="1_ipj1m"]
+[ext_resource type="Texture2D" path="res://Asset/bad.png" id="2_ipj1m"]
+[ext_resource type="FontFile" uid="uid://lwg1llwshtl" path="res://PressStart2P-Regular.ttf" id="3_1m3bu"]
+[ext_resource type="AudioStream" uid="uid://b1rw4v6grac5o" path="res://sound/08_jingle_game_over.mp3" id="4_qfb3n"]
+[ext_resource type="AudioStream" uid="uid://bi1lyq0lnh0ln" path="res://sound/button-click-01.wav" id="5_1m3bu"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ostjc"]
+bg_color = Color(0.95686275, 0.70980394, 0.7529412, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.84313726, 0.4862745, 0.5686275, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q7roy"]
+bg_color = Color(0.9137255, 0.60784316, 0.6666667, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.84313726, 0.4862745, 0.5686275, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_000ck"]
+bg_color = Color(0.972549, 0.7882353, 0.8156863, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ma7py"]
+bg_color = Color(0.7882353, 0.7254902, 0.8627451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.5529412, 0.47058824, 0.64705884, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uxlg7"]
+bg_color = Color(0.6627451, 0.58431375, 0.7529412, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.5529412, 0.47058824, 0.64705884, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xwl12"]
+bg_color = Color(0.8509804, 0.79607844, 0.9098039, 1)
+
+[node name="GoodEnding" type="Control" unique_id=1269394347]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ipj1m")
+
+[node name="Background" type="TextureRect" parent="." unique_id=2048617753]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_ipj1m")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Judul" type="Label" parent="." unique_id=1696209451]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -408.0
+offset_top = 231.0
+offset_right = 397.0
+offset_bottom = 266.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.4, 0.3137255, 0.47058824, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("3_1m3bu")
+theme_override_font_sizes/font_size = 35
+text = "MASA PERCOBAAN SELESAI"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Narasi" type="Label" parent="." unique_id=1225309776]
+custom_minimum_size = Vector2(800, 150)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = -75.0
+offset_right = 400.0
+offset_bottom = 75.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 0.9411765, 0.8392157, 1)
+theme_override_fonts/font = ExtResource("3_1m3bu")
+text = "Sayangnya, hasil kerjamu selama tiga hari belum memenuhi harapan. Kamu belum berhasil menjadi karyawan tetap. Jangan menyerah, masih ada kesempatan untuk mencoba lagi!"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="TombolContainer" type="HBoxContainer" parent="." unique_id=16543440]
+custom_minimum_size = Vector2(464, 65)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -234.0
+offset_top = -263.0
+offset_right = 231.0
+offset_bottom = -198.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 25
+alignment = 1
+
+[node name="TombolMainLagi" type="Button" parent="TombolContainer" unique_id=115582697]
+custom_minimum_size = Vector2(220, 65)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.45882353, 0.2509804, 0.29411766, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(0.627451, 0.30980393, 0.39607844, 1)
+theme_override_fonts/font = ExtResource("3_1m3bu")
+theme_override_styles/normal = SubResource("StyleBoxFlat_ostjc")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_q7roy")
+theme_override_styles/hover = SubResource("StyleBoxFlat_000ck")
+text = "MAIN LAGI"
+
+[node name="TombolMenuUtama" type="Button" parent="TombolContainer" unique_id=1839339860]
+custom_minimum_size = Vector2(220, 65)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.4, 0.3137255, 0.47058824, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(0.6627451, 0.58431375, 0.7529412, 1)
+theme_override_fonts/font = ExtResource("3_1m3bu")
+theme_override_styles/normal = SubResource("StyleBoxFlat_ma7py")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_uxlg7")
+theme_override_styles/hover = SubResource("StyleBoxFlat_xwl12")
+text = "MENU UTAMA"
+
+[node name="SFXBadEnding" type="AudioStreamPlayer2D" parent="." unique_id=1739815329]
+stream = ExtResource("4_qfb3n")
+autoplay = true
+bus = &"SFX"
+
+[node name="SuaraKlik" type="AudioStreamPlayer2D" parent="." unique_id=1704715380]
+stream = ExtResource("5_1m3bu")
+volume_db = 5.0
+bus = &"SFX"

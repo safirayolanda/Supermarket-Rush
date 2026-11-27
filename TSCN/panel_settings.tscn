@@ -1,0 +1,197 @@
+[gd_scene format=3 uid="uid://dyfptiw43wos6"]
+
+[ext_resource type="FontFile" uid="uid://lwg1llwshtl" path="res://PressStart2P-Regular.ttf" id="1_4gsdl"]
+[ext_resource type="Script" path="res://panel_settings.gd" id="1_a7v1s"]
+[ext_resource type="AudioStream" uid="uid://bi1lyq0lnh0ln" path="res://sound/button-click-01.wav" id="3_jod2i"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nlkkf"]
+bg_color = Color(0.8666667, 0.9490196, 0.92941177, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.2784314, 0.4862745, 0.47058824, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rehd0"]
+bg_color = Color(0.65882355, 0.8627451, 0.84313726, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2784314, 0.4862745, 0.47058824, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_j4ijv"]
+bg_color = Color(0.2784314, 0.4862745, 0.47058824, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6onty"]
+bg_color = Color(0.65882355, 0.8627451, 0.84313726, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yxjji"]
+bg_color = Color(0.2784314, 0.4862745, 0.47058824, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qnx6n"]
+bg_color = Color(0.65882355, 0.8627451, 0.84313726, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8laew"]
+bg_color = Color(1, 0.9607843, 0.8745098, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2784314, 0.4862745, 0.47058824, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yhg16"]
+bg_color = Color(0.2784314, 0.4862745, 0.47058824, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jo7rn"]
+bg_color = Color(0.65882355, 0.8627451, 0.84313726, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jedoa"]
+bg_color = Color(0.8666667, 0.9490196, 0.92941177, 1)
+
+[node name="PanelSettings" type="Panel" unique_id=1806214249]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -250.0
+offset_top = -200.0
+offset_right = 250.0
+offset_bottom = 200.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_nlkkf")
+script = ExtResource("1_a7v1s")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1247289016]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 18
+
+[node name="HeaderSettings" type="Panel" parent="VBoxContainer" unique_id=1821624210]
+custom_minimum_size = Vector2(0, 65)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_rehd0")
+
+[node name="LabelJudul" type="Label" parent="VBoxContainer/HeaderSettings" unique_id=876130822]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -128.0
+offset_top = 16.0
+offset_right = 128.0
+offset_bottom = 48.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.2784314, 0.4862745, 0.47058824, 1)
+theme_override_fonts/font = ExtResource("1_4gsdl")
+theme_override_font_sizes/font_size = 32
+text = "SETTINGS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LabelBGM" type="Label" parent="." unique_id=247398445]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -231.0
+offset_top = -110.0
+offset_right = -15.0
+offset_bottom = -80.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.2784314, 0.4862745, 0.47058824, 1)
+theme_override_fonts/font = ExtResource("1_4gsdl")
+theme_override_font_sizes/font_size = 18
+text = "MUSIC VOLUME"
+
+[node name="SliderBGM" type="HSlider" parent="." unique_id=2032905897]
+custom_minimum_size = Vector2(460, 24)
+layout_mode = 0
+offset_left = 24.0
+offset_top = 126.0
+offset_right = 484.0
+offset_bottom = 150.0
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_j4ijv")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_6onty")
+value = 100.0
+
+[node name="LabelSFX" type="Label" parent="." unique_id=275444775]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -228.0
+offset_top = -27.0
+offset_right = 114.0
+offset_bottom = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.2784314, 0.4862745, 0.47058824, 1)
+theme_override_fonts/font = ExtResource("1_4gsdl")
+theme_override_font_sizes/font_size = 18
+text = "SOUND EFFECT VOLUME"
+
+[node name="SliderSFX" type="HSlider" parent="." unique_id=343643827]
+custom_minimum_size = Vector2(460, 24)
+layout_mode = 0
+offset_left = 21.0
+offset_top = 212.0
+offset_right = 481.0
+offset_bottom = 236.0
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_yxjji")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_qnx6n")
+value = 100.0
+
+[node name="TombolKembali" type="Button" parent="." unique_id=919518676]
+custom_minimum_size = Vector2(180, 50)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -92.0
+offset_top = -104.0
+offset_right = 88.0
+offset_bottom = -54.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.2784314, 0.4862745, 0.47058824, 1)
+theme_override_colors/font_hover_color = Color(0.19215687, 0.36862746, 0.35686275, 1)
+theme_override_colors/icon_pressed_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("1_4gsdl")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxFlat_8laew")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_yhg16")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jo7rn")
+theme_override_styles/focus = SubResource("StyleBoxFlat_jedoa")
+text = "KEMBALI"
+
+[node name="SFXButton" type="AudioStreamPlayer2D" parent="." unique_id=1679389709]
+stream = ExtResource("3_jod2i")
+volume_db = 5.0
+bus = &"SFX"
