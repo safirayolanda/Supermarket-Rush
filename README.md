@@ -35,6 +35,21 @@ Setiap pilihan memiliki konsekuensi yang akan memengaruhi jumlah koin dan hasil 
 - **Platform:** Windows PC / Laptop
 - **Genre:** Simulation dan Puzzle
 
+## 📥 Cara Mengunduh dan Membuka Project di Godot
+
+1. Buka repository GitHub **Supermarket Rush**.
+2. Klik tombol **Code**.
+3. Pilih **Download ZIP** untuk mengunduh seluruh project.
+4. Setelah selesai, ekstrak file ZIP ke folder yang diinginkan.
+5. Buka **Godot Engine**.
+6. Pada halaman Project Manager, pilih **Import**.
+7. Klik **Browse**, lalu cari folder hasil ekstrak project.
+8. Pilih file `project.godot`.
+9. Klik **Import & Edit**.
+10. Setelah project terbuka, tekan tombol **Play** untuk menjalankan game.
+
+**Catatan:** Pastikan Godot Engine versi 4.7.2 sudah terpasang di komputer sebelum membuka project.
+
 ## 👥 Tim Pengembang
 - Safira Yolanda Firmansah
 - Ahmad Nur Zakki
